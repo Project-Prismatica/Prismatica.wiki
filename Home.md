@@ -1,6 +1,6 @@
 ## Welcome to the PRISMatica wiki!
 
-Are you anxious to get your [Metasploit Development Environment](https://github.com/rapid7/metasploit-framework/wiki/ Setting-Up-a-Metasploit-Development-Environment) set up and start [[Landing Pull Requests]] and contribute excellent codez!?
+Are you anxious to get your [Development Environment](https://github.com/Project-Prismatica/Prismatica/tree/master) set up and start [[Landing Pull Requests]] and contribute excellent codez!?
                                                                                                                      
 # Getting Started #                                                                                                  
                                                                                                                      
